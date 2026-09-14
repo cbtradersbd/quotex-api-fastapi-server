@@ -4,13 +4,13 @@
 > Stream live prices, track real-time payouts, record 8-day M1 candle histories, and power automated binary trading bots.
 
 [![Telegram Contact](https://img.shields.io/badge/Contact-Telegram-blue?style=for-the-badge&logo=telegram)](https://t.me/YouKnowWho_am)
-[![FastAPI Docs](https://img.shields.io/badge/FastAPI-Live_Swagger_Docs-009688?style=for-the-badge&logo=fastapi)](https://api1.api.cbtraderbd.xyz/docs)
+[![FastAPI Docs](https://img.shields.io/badge/FastAPI-Live_Swagger_Docs-009688?style=for-the-badge&logo=fastapi)](https://api1.api.cbtradersbd.com/docs)
 [![License](https://img.shields.io/badge/License-Commercial_Source_Code-green?style=for-the-badge)](https://t.me/YouKnowWho_am)
 
 ---
 
 ## 🚀 Live API Interactive Documentation
-👉 **[https://api1.api.cbtraderbd.xyz/docs](https://api1.api.cbtraderbd.xyz/docs)**
+👉 **[https://api1.api.cbtradersbd.com/docs](https://api1.api.cbtradersbd.com/docs)**
 
 ---
 

@@ -1,6 +1,6 @@
 import requests
 
-API_ENDPOINT = "https://api1.api.cbtraderbd.xyz"
+API_ENDPOINT = "https://api1.api.cbtradersbd.com"
 
 def get_quotex_live_feed(pair="EURUSD_otc"):
     print(f"📡 Querying live 24/7 Quotex data for {pair} from {API_ENDPOINT}...")
